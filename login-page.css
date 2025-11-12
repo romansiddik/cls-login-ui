@@ -1,0 +1,133 @@
+/* Google Font Import */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* ডিফল্ট মার্জিন-প্যাডিং বাদ দিয়ে ফন্ট সেট */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* পুরো body কে flex দিয়ে সেন্টার করা */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* ভিউপোর্টের পুরো height */
+    background: url("img2.jpg");
+    background-size: cover; /* ছবি পুরো screen ঢেকে যাবে */
+    background-position: center; /* ছবির মাঝখান ফোকাস */
+}
+
+/* wrapper design */
+.wrapper{
+    width: 420px;
+    background: transparent; /* স্বচ্ছ background */
+    border: 2px solid rgba(255, 255, 255, 0.2); /* হালকা সাদা বর্ডার */
+    backdrop-filter: blur(20px); /* কাচের মত blur effect */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* হালকা shadow */
+    color: #fff; /* সব টেক্সট সাদা */
+    border-radius: 10px; /* কোণ গোলাকার */
+    padding: 30px 40px;
+    position: relative;
+}
+
+/* শিরোনাম "Login" */
+.wrapper h1{
+    font-size: 36px;
+    text-align: center;
+}
+
+/* inputbox design */
+.wrapper .inputbox{
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    position: relative; /* যাতে আইকন বসানো যায় */
+}
+
+/* Input field design */
+.inputbox input{
+    width: 100%;
+    height: 100%;
+    background: transparent; /* স্বচ্ছ */
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, 0.2); /* সাদা বর্ডার */
+    border-radius: 40px; /* গোলাকার input */
+    font-size: 16px;
+    color: #fff; /* লেখা সাদা */
+    padding: 20px 45px 20px 20px; /* বাম-ডানে জায়গা */
+}
+
+/* Placeholder রঙ */
+.inputbox input::placeholder{
+    color: #fff;
+}
+
+/* input এর পাশে আইকন */
+.inputbox i{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+/* remember + forget row */
+.remember-forget{
+    font-size: 14px;
+    font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+}
+
+/* চেকবক্স রঙ */
+.remember-forget label input{
+    accent-color: #fff;
+    margin-right: 3px;
+}
+
+/* লিঙ্ক */
+.remember-forget a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.remember-forget a:hover{
+    text-decoration: underline;
+}
+
+/* Login Button */
+.wrapper .btn{
+    width: 100%;
+    height: 45px;
+    background: #fff; /* সাদা ব্যাকগ্রাউন্ড */
+    border: none;
+    outline: none;
+    border-radius: 40px; /* গোলাকার */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333; /* লেখা কালো */
+    font-weight: 600;
+}
+
+/* রেজিস্টার লিঙ্ক */
+.wrapper .register-link{
+    text-align: center;
+    font-size: 14.5px;
+    margin: 20px 0 15px;
+}
+
+.register-link p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover{
+    text-decoration: underline;
+}

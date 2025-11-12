@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> <!-- ওয়েবসাইটে বাংলা/ইংরেজি সহ সব ক্যারেক্টার সাপোর্ট করবে -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- মোবাইল রেসপন্সিভ -->
+    <title>Login Page</title> <!-- ব্রাউজারের ট্যাবে নাম -->
+    
+    <!-- CSS ফাইল লিঙ্ক -->
+    <link rel="stylesheet" href="login-page.css">
+    
+    <!-- Boxicons (ইউজার আর লক আইকন) -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <!-- পুরো ফর্মের wrapper -->
+    <div class="wrapper">
+        <form action="">
+            <h1>Login</h1> <!-- ফর্মের শিরোনাম -->
+
+            <!-- ইউজারনেম ইনপুট -->
+            <div class="inputbox">
+                <input type="text" placeholder="Username" required>
+                <i class='bx bxs-user'></i> <!-- ইউজার আইকন -->
+            </div>
+
+            <!-- পাসওয়ার্ড ইনপুট -->
+            <div class="inputbox">
+                <input type="password" placeholder="Password" required>
+                <i class='bx bxs-lock-alt'></i> <!-- লক আইকন -->
+            </div>
+
+            <!-- Remember Me & Forget Password -->
+            <div class="remember-forget">
+                <label><input type="checkbox">Remember Me</label>
+                <a href="#">Forget Password</a>
+            </div>
+
+            <!-- লগইন বাটন -->
+            <button type="submit" class="btn">Login</button>
+
+            <!-- রেজিস্টার লিঙ্ক -->
+            <div class="register-link">
+                <p>Don't have an account? <a href="#">Register</a></p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
